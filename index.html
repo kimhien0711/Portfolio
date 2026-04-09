@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cao Thi Kim Hien - Front-End Developer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">Kim Hien</div>
+
+        <div class="nav-menu" id="navMenu">
+          <a href="#home" class="nav-link" onclick="setActive(event)"
+            >Home</a
+          >
+          <a href="#about" class="nav-link" onclick="setActive(event)">About</a>
+          <a href="#projects" class="nav-link" onclick="setActive(event)"
+            >Projects</a
+          >
+          <a href="#experience" class="nav-link" onclick="setActive(event)"
+            >Experience</a
+          >
+          <a href="#contact" class="nav-link" onclick="setActive(event)"
+            >Contact</a
+          >
+        </div>
+
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1>Cao Thi <span class="accent">Kim Hien</span></h1>
+            <p class="subtitle">Front-End Developer</p>
+            <p class="description">
+              I craft beautiful, responsive web experiences with React and
+              modern JavaScript. Final-year student passionate about creating
+              intuitive interfaces.
+            </p>
+            <div class="cta-buttons">
+              <a href="#projects" class="btn btn-primary">View My Work</a>
+              <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
+          </div>
+
+          <div class="hero-image">
+            <div>
+              <img src="images/avatar.png" alt="Profile" class="profile-pic" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              I'm a final-year student at PNV pursuing a career as a Front-End
+              Developer. I have hands-on experience with React, TypeScript, and
+              modern web technologies.
+            </p>
+            <p>
+              My passion lies in building responsive, accessible, and performant
+              web applications. I believe in writing clean code and creating
+              intuitive user experiences.
+            </p>
+            <p>
+              When I'm not coding, you'll find me exploring new design trends,
+              contributing to open-source projects, or learning new
+              technologies.
+            </p>
+          </div>
+          <div class="about-facts">
+            <div class="fact-box">
+              <h3>Quick Facts</h3>
+              <ul>
+                <li>📍 Location: Sơn Trà - Đà Nẵng</li>
+                <li>🎓 Education: Passerelles Numériques Vietnam</li>
+                <li>💼 Current Role: Intern at Rainscales Vietnam</li>
+                <li>⚡ Specialization: Front-End Development</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <h3>Flashcard Learning Web App - Enosta</h3>
+            <p>
+              This is a flashcard learning web application developed for Enosta, designed to enhance users' learning experience through interactive flashcards and quizzes.
+            </p>
+            <ul>
+                <li>Flashcard UI with 3D flip & navigation.</li>
+                <li>Implemented Fill-in-the-Blank quiz mode with API integration.</li>
+                <li>Developed Login/Register pages and card import modal (JSON).</li>
+            </ul>
+            <div class="tech-tags">
+              <span class="tag">React</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <a href="https://flashiq-nine.vercel.app/" target="_blank" class="project-link">View Project →</a>
+          </div>
+
+          <div class="project-card">
+            <h3>Hotel Booking System - Zimaw LLC</h3>
+            <p>
+              This project is a hotel booking system developed for Zimaw LLC, designed to streamline the process of reserving accommodations.
+            </p>
+            <ul>
+                <li>Built responsive UI and integrated routing with RESTful APIs (ExpressJS).</li>
+                <li>Completed 5 main pages: Homepage, Booking Manual, Admin CRUD, Checkout.</li>
+                <li>Collaborated in Agile/Scrum workflow.</li>
+            </ul>
+            <div class="tech-tags">
+              <span class="tag">React</span>
+              <span class="tag">Express.js</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+            <a href="#" class="project-link">View Project →</a>
+          </div>
+
+          <div class="project-card">
+            <h3>Clothing E-commerce Website - Group Project</h3>
+            <p>
+              This is a clothing e-commerce website developed as a group project, designed to provide users with a seamless online shopping experience.
+            </p>
+            <ul>
+                <li>Developed RESTful APIs (PHP/MVC) and integrated data into UI.</li>  
+                <li>Built responsive, interactive front-end managed images with Cloudinary.</li>
+                <li>Worked in Scrum framework and handled dependencies with Composer.</li>
+            </ul>
+            <div class="tech-tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">MongoDB</span>
+            </div>
+            <a href="#" class="project-link">View Project →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="exp-section">
+      <div class="exp-container">
+        <h2 class="exp-title">Education & Experience</h2>
+
+        <div class="exp-grid">
+          <!-- LEFT: EXPERIENCE -->
+          <div class="exp-col">
+            <h3 class="col-title">Professional Journey</h3>
+
+            <div class="exp-card">
+              <span class="badge">Apr 2026 - current</span>
+              <h4>Front-End Developer Intern</h4>
+              <p class="company">Rainscales Vietnam</p>
+              <p>
+                Developed responsive UI with React & Tailwind. Worked with
+                designers to deliver pixel-perfect layouts.
+              </p>
+              <div class="tags">
+                <span>React</span>
+                <span>UI</span>
+                <span>Frontend</span>
+              </div>
+            </div>
+
+            <div class="exp-card">
+              <span class="badge">Dec 2025 - Jan 2026</span>
+              <h4>Front-End Developer Intern</h4>
+              <p class="company">Enosta</p>
+              <p>
+                Developed responsive UI with React & Tailwind. Worked with
+                designers to deliver pixel-perfect layouts.
+              </p>
+              <div class="tags">
+                <span>React</span>
+                <span>UI</span>
+                <span>Frontend</span>
+              </div>
+            </div>
+
+            <div class="exp-card">
+              <span class="badge">Jun 2025 - Aug 2025</span>
+              <h4>Front-End Developer Intern</h4>
+              <p class="company">Zimaw LLC</p>
+              <p>
+                Developed responsive UI with React & Tailwind. Worked with
+                designers to deliver pixel-perfect layouts.
+              </p>
+              <div class="tags">
+                <span>React</span>
+                <span>UI</span>
+                <span>Frontend</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: EDUCATION -->
+          <div class="exp-col">
+            <h3 class="col-title">Academic Background</h3>
+
+            <div class="exp-card">
+              <span class="badge">2023 - 2026</span>
+              <h4>Passerelles Numériques Vietnam</h4>
+              <h4>Da Nang College</h4>
+              <p class="company">Diploma of Software Engineering</p>
+            </div>
+
+            <div class="exp-card">
+              <span class="badge">2026</span>
+              <h4>Professional Certifications</h4>
+              <p>Special Module at Enosta Company</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills">
+      <div class="container">
+        <h2>Skills & Technologies</h2>
+        <div class="skills-grid">
+          <div class="skill-box">
+            <h3>Skills</h3>
+            <ul>
+              <li>Teamwork</li>
+              <li>Problem Solving</li>
+              <li>Communication</li>
+              <li>Adaptability</li>
+            </ul>
+          </div>
+
+          <div class="skill-box">
+            <h3>Technologies</h3>
+
+            <figure>
+              <img>
+                <img src="images/react.png" alt="React" width="30" />
+                React
+              </img>
+            </figure>
+            <figure>
+              <img>
+                <img src="images/javascript.png" alt="JavaScript" width="30" />
+                JavaScript
+              </img>
+            </figure>
+            <figure>
+              <figcaption>
+                <img src="images/typescript.png" alt="TypeScript" width="30" />
+                TypeScript
+              </figcaption>
+            </figure>
+            <figure>
+              <figcaption>
+                <img src="images/bootstrap.png" alt="Bootstrap" width="30" />
+                Bootstrap
+              </figcaption>
+            </figure>
+            <figure>
+              <figcaption>
+                <img src="images/tailwind.png" alt="Tailwind CSS" width="30" />
+                Tailwind CSS
+              </figcaption>
+            </figure>
+
+            <figure>
+              <figcaption>
+                <img src="images/html.png" alt="HTML" width="30" />
+                HTML
+              </figcaption>
+            </figure>
+            <figure>
+              <figcaption>
+                <img src="images/CSS.png" alt="CSS" width="30" />
+                CSS
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="skill-box">
+            <h3>Tools</h3>
+            <figure>
+              <figcaption>
+                <img src="images/github.png" alt="GitHub" width="30" />
+                GitHub
+              </figcaption>
+            </figure>
+            <figure>
+              <figcaption>
+                <img src="images/figma.png" alt="Figma" width="30" />
+                Figma
+              </figcaption>
+            </figure>
+            <figure>
+              <figcaption>
+                <img src="images/mySQL.png" alt="MySQL" width="30" />
+                MySQL
+              </figcaption>
+            </figure>
+            <figure>
+              <figcaption>
+                <img src="images/postgresql.png" alt="PostgreSQL" width="30" />
+                PostgreSQL
+              </figcaption>
+            </figure>
+            <figure>
+              <figcaption>
+                <img src="images/postman.png" alt="Postman" width="30" />
+                Postman
+              </figcaption>
+            </figure>
+            <figure>
+              <figcaption>
+                <img src="images/jira.png" alt="Jira" width="30" />
+                Jira
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Let's Connect</h2>
+        <p class="contact-subtitle">
+          I'm always open to new opportunities and collaborations. Feel free to
+          reach out!
+        </p>
+
+        <div class="social-links">
+          <a
+            href="mailto:hien.cao26@student.passerellesnumeriques.org"
+            class="social-btn"
+            >✉️ Email</a
+          >
+          <a href="https://github.com" class="social-btn">🔗 GitHub</a>
+          <a href="https://linkedin.com" class="social-btn">💼 LinkedIn</a>
+        </div>
+
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea placeholder="Your Message" rows="5" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 Cao Thi Kim Hien. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
